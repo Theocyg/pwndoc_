@@ -1,0 +1,14 @@
+²<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <!-- Baisse la verbosité des logs LanguageTool -->
+  <logger name="org.languagetool" level="WARN"/>
+
+  <!-- Optionnel : restreindre d'autres packages bruyants -->
+  <!-- <logger name="org.eclipse.jetty" level="WARN"/> -->
+
+  <!-- Niveau global de secours -->
+  <root level="WARN">
+    <appender-ref ref="CONSOLE"/>
+  </root>
+</configuration>
+

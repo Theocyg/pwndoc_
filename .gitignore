@@ -1,0 +1,29 @@
+.DS_Store
+.thumbs.db
+node_modules
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+mongo-data*
+.quasar
+custom-generator.js
+dist
+docker-compose.override.yml
+*.bak
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Version managers
+.tool-versions
+
+# Fichiers de session Claude
+REFONTE_SUIVI.md
+pwndoc_refonte_brief.md
+.claude/
